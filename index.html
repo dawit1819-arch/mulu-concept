@@ -1,0 +1,654 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mulu Ethiopian Restaurant · Malden, MA</title>
+<meta name="description" content="Ethiopian food in Malden, MA. Doro wot, tibs, kitfo, vegetarian combos and Ethiopian breakfast. 1B Highland Ave. Featured in The Boston Globe.">
+<link rel="icon" href="img/logo.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,800;1,9..144,400;1,9..144,600&family=Figtree:wght@400;500;600;700&family=Noto+Serif+Ethiopic:wght@600;800&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Restaurant","name":"Mulu Ethiopian Restaurant","servesCuisine":"Ethiopian","telephone":"+1-781-851-4517","priceRange":"$$",
+"address":{"@type":"PostalAddress","streetAddress":"1B Highland Ave","addressLocality":"Malden","addressRegion":"MA","postalCode":"02148","addressCountry":"US"},
+"geo":{"@type":"GeoCoordinates","latitude":42.4143007,"longitude":-71.0782131},
+"openingHoursSpecification":[
+{"@type":"OpeningHoursSpecification","dayOfWeek":"Tuesday","opens":"12:00","closes":"23:59"},
+{"@type":"OpeningHoursSpecification","dayOfWeek":["Wednesday","Thursday","Friday","Saturday","Sunday"],"opens":"12:00","closes":"01:00"}]}
+</script>
+<style>
+:root{
+  --cream:#F4EADB; --paper:#FBF6EE; --ink:#2A1A14; --ink-2:#5B463C;
+  --red:#B3261E; --red-d:#8C1C16; --gold:#E2A21B; --green:#2E6A3B;
+  --line:rgba(42,26,20,.14);
+  --display:"Fraunces",Georgia,serif; --body:"Figtree",system-ui,sans-serif; --geez:"Noto Serif Ethiopic",serif;
+  --r:18px; --max:1180px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:var(--paper);color:var(--ink);font:400 17px/1.6 var(--body);overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 20px}
+h1,h2,h3{font-family:var(--display);font-weight:600;line-height:1.05;letter-spacing:-.02em}
+.eyebrow{font:700 12px/1 var(--body);letter-spacing:.18em;text-transform:uppercase;color:var(--red)}
+.geez{font-family:var(--geez)}
+
+/* tibeb: the woven border on Ethiopian dresses */
+.tibeb{height:22px;background:
+  linear-gradient(var(--green),var(--green)) top/100% 3px no-repeat,
+  linear-gradient(var(--green),var(--green)) bottom/100% 3px no-repeat,
+  conic-gradient(from 135deg at 50% 0,var(--gold) 90deg,transparent 0) 0 3px/22px 8px repeat-x,
+  conic-gradient(from -45deg at 50% 100%,var(--red) 90deg,transparent 0) 0 11px/22px 8px repeat-x,
+  var(--cream)}
+
+.btn{display:inline-flex;align-items:center;gap:.5em;padding:14px 22px;border-radius:999px;font:600 16px/1 var(--body);text-decoration:none;border:2px solid transparent;transition:transform .2s,background .2s,color .2s;cursor:pointer}
+.btn:hover{transform:translateY(-2px)}
+.btn-red{background:var(--red);color:#fff}.btn-red:hover{background:var(--red-d)}
+.btn-line{border-color:var(--ink);color:var(--ink)}.btn-line:hover{background:var(--ink);color:var(--paper)}
+.btn svg{width:18px;height:18px}
+
+/* header */
+header{position:sticky;top:0;z-index:50;background:rgba(251,246,238,.9);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:70px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none}
+.brand img{width:44px;height:44px;border-radius:50%}
+.brand b{font:700 20px/1 var(--display)}
+.brand small{display:block;font:500 11px/1.4 var(--body);letter-spacing:.14em;text-transform:uppercase;color:var(--ink-2)}
+.links{display:flex;gap:26px;align-items:center}
+.links a{text-decoration:none;font-weight:600;font-size:15px}
+.links a:not(.btn):hover{color:var(--red)}
+.links .btn{padding:11px 18px;font-size:15px}
+@media(max-width:820px){.links{display:none}}
+
+/* hero */
+.hero{position:relative;background:var(--cream);overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.05fr 1fr;align-items:center;gap:40px;padding-top:64px;padding-bottom:84px}
+.status{display:inline-flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--line);padding:7px 14px;border-radius:999px;font:600 14px/1 var(--body);margin-bottom:26px}
+.dot{width:9px;height:9px;border-radius:50%;background:#999}
+.dot.on{background:#2DA44E;box-shadow:0 0 0 4px rgba(45,164,78,.18)}
+.hero h1{font-size:clamp(46px,7vw,92px);font-weight:600}
+.hero h1 em{font-style:italic;color:var(--red);font-weight:400}
+.hero .lede{font-size:clamp(17px,1.6vw,20px);color:var(--ink-2);max-width:30em;margin:22px 0 32px}
+.hero .lede .geez{color:var(--ink);font-weight:800}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.plate{position:relative;aspect-ratio:1;max-width:560px;width:100%;justify-self:center}
+.plate::before{content:"";position:absolute;inset:-4%;border-radius:50%;background:repeating-conic-gradient(var(--gold) 0 6deg,var(--cream) 6deg 12deg);opacity:.5}
+.plate img{position:relative;width:100%;height:100%;filter:drop-shadow(0 30px 30px rgba(42,26,20,.45));animation:spin 90s linear infinite}
+.plate:hover img{animation-play-state:paused}
+@keyframes spin{to{transform:rotate(360deg)}}
+.tag{position:absolute;background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:10px 14px;font:600 14px/1.3 var(--body);box-shadow:0 10px 30px -10px rgba(0,0,0,.25)}
+.tag span{display:block;font-weight:400;color:var(--ink-2);font-size:13px}
+.tag.t1{left:-4%;top:12%}.tag.t2{right:-2%;bottom:14%}
+@media(max-width:860px){.hero .wrap{grid-template-columns:1fr;padding-top:36px;padding-bottom:56px}.plate{max-width:420px;order:-1}.tag.t1{left:0}.tag.t2{right:0}}
+
+/* load reveal */
+.rise{opacity:0;transform:translateY(18px);animation:rise .8s cubic-bezier(.2,.7,.2,1) forwards}
+.d1{animation-delay:.1s}.d2{animation-delay:.22s}.d3{animation-delay:.34s}.d4{animation-delay:.46s}
+@keyframes rise{to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.rise{animation:none;opacity:1;transform:none}.plate img{animation:none}}
+
+/* press */
+.press{background:var(--ink);color:var(--cream)}
+.press .wrap{display:flex;align-items:center;justify-content:center;gap:18px 28px;flex-wrap:wrap;padding-top:26px;padding-bottom:26px;text-align:center}
+.press q{font:italic 400 clamp(18px,2.2vw,24px)/1.3 var(--display)}
+.press a{font:600 13px/1 var(--body);letter-spacing:.14em;text-transform:uppercase;color:var(--gold);text-decoration:none;border-bottom:1px solid currentColor;padding-bottom:3px}
+
+section{padding:96px 0}
+.head{max-width:640px;margin-bottom:44px}
+.head h2{font-size:clamp(36px,5vw,58px);margin:14px 0 14px}
+.head p{color:var(--ink-2);font-size:18px}
+
+/* first time */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.step{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:28px}
+.step .n{font:800 52px/1 var(--display);color:var(--gold)}
+.step h3{font-size:24px;margin:14px 0 8px}
+.step p{color:var(--ink-2)}
+.heat{margin-top:22px;display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.heat div{border-radius:var(--r);padding:20px 24px;color:#fff}
+.heat b{font:600 20px/1.2 var(--display);display:block;margin-bottom:4px}
+.heat small{font-size:15px;opacity:.9}
+@media(max-width:820px){.steps,.heat{grid-template-columns:1fr}}
+
+/* menu */
+#menu{background:var(--cream)}
+.tabs{display:inline-flex;background:#fff;border:1px solid var(--line);border-radius:999px;padding:5px;margin-bottom:20px}
+.tabs button{border:0;background:none;font:600 15px/1 var(--body);padding:12px 20px;border-radius:999px;cursor:pointer;color:var(--ink)}
+.tabs button[aria-selected=true]{background:var(--ink);color:var(--paper)}
+.tools{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:30px}
+.chip{border:1px solid var(--line);background:var(--paper);font:600 14px/1 var(--body);padding:10px 15px;border-radius:999px;cursor:pointer;color:var(--ink);white-space:nowrap}
+.chip[aria-pressed=true]{background:var(--red);border-color:var(--red);color:#fff}
+.search{flex:1 1 220px;min-width:0;border:1px solid var(--line);background:#fff;border-radius:999px;padding:11px 18px;font:400 15px var(--body);color:var(--ink)}
+.cats{display:flex;gap:8px;overflow-x:auto;padding-bottom:6px;margin-bottom:26px;scrollbar-width:thin}
+.cat{margin:0 0 40px}
+.cat h3{font-size:30px;display:flex;align-items:baseline;gap:12px;border-bottom:2px solid var(--ink);padding-bottom:10px;margin-bottom:6px}
+.cat h3 small{font:500 14px var(--body);color:var(--ink-2)}
+.items{display:grid;grid-template-columns:1fr 1fr;column-gap:48px}
+.item{padding:16px 0;border-bottom:1px dashed var(--line)}
+.item .top{display:flex;align-items:baseline;gap:10px}
+.item .name{font:600 19px/1.25 var(--display)}
+.item .fill{flex:1;border-bottom:2px dotted rgba(42,26,20,.25);transform:translateY(-4px)}
+.item .price{font:700 17px var(--body);color:var(--red)}
+.item p{color:var(--ink-2);font-size:15px;margin-top:4px}
+.badges{display:inline-flex;gap:5px;margin-left:2px}
+.b{font:700 10px/1 var(--body);letter-spacing:.08em;text-transform:uppercase;padding:4px 6px;border-radius:5px;vertical-align:middle}
+.b.v{background:#DDEBDD;color:var(--green)}.b.s{background:#F6D9D6;color:var(--red-d)}.b.p{background:#F8E7BC;color:#7A5300}
+.empty{padding:40px 0;color:var(--ink-2)}
+.note{font-size:14px;color:var(--ink-2);margin-top:8px}
+@media(max-width:820px){.items{grid-template-columns:1fr}}
+
+/* gallery */
+.gal{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:220px;gap:14px}
+.gal figure{position:relative;border-radius:var(--r);overflow:hidden;background:var(--cream)}
+.gal img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.gal figure:hover img{transform:scale(1.05)}
+.gal figcaption{position:absolute;left:12px;bottom:12px;background:rgba(251,246,238,.92);padding:6px 11px;border-radius:999px;font:600 13px var(--body)}
+.g1{grid-column:span 2;grid-row:span 2}.g4{grid-column:span 2}
+@media(max-width:820px){.gal{grid-template-columns:1fr 1fr;grid-auto-rows:170px}.g4{grid-column:span 2}}
+
+/* reviews */
+#reviews{background:var(--ink);color:var(--cream)}
+#reviews .head p{color:rgba(244,234,219,.75)}
+#reviews .eyebrow{color:var(--gold)}
+.revs{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.rev{border:1px solid rgba(244,234,219,.18);border-radius:var(--r);padding:30px}
+.rev .stars{color:var(--gold);letter-spacing:3px;margin-bottom:14px}
+.rev blockquote{font:400 21px/1.4 var(--display)}
+.rev cite{display:block;margin-top:18px;font:600 14px var(--body);font-style:normal;opacity:.75}
+@media(max-width:820px){.revs{grid-template-columns:1fr}}
+
+/* visit */
+.visit{display:grid;grid-template-columns:1fr 1.1fr;gap:40px;align-items:start}
+.card{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:30px}
+.card h3{font-size:26px;margin-bottom:16px}
+.hours{width:100%;border-collapse:collapse;font-size:16px}
+.hours td{padding:9px 0;border-bottom:1px solid var(--line)}
+.hours td:last-child{text-align:right;font-weight:600}
+.hours tr.today td{color:var(--red);font-weight:700}
+.addr{font:600 22px/1.3 var(--display);margin-bottom:6px}
+.map{border-radius:var(--r);overflow:hidden;border:1px solid var(--line);height:100%;min-height:420px}
+.map iframe{width:100%;height:100%;min-height:420px;border:0;display:block}
+.social{display:flex;gap:10px;margin-top:18px;flex-wrap:wrap}
+@media(max-width:860px){.visit{grid-template-columns:1fr}}
+
+footer{background:var(--ink);color:rgba(244,234,219,.7);padding:40px 0 110px;font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+footer b{color:var(--cream);font-family:var(--display);font-size:18px}
+
+/* phone bar */
+.bar{position:fixed;left:12px;right:12px;bottom:12px;z-index:60;display:none;grid-template-columns:repeat(3,1fr);gap:6px;background:var(--ink);border-radius:20px;padding:6px;box-shadow:0 14px 40px -10px rgba(0,0,0,.5)}
+.bar a{display:flex;flex-direction:column;align-items:center;gap:3px;padding:9px 0;border-radius:14px;color:var(--cream);text-decoration:none;font:600 12px var(--body)}
+.bar a.main{background:var(--red);color:#fff}
+.bar svg{width:20px;height:20px}
+@media(max-width:820px){.bar{display:grid}}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+
+/* spinning plate showcase (same idea as the Lalibela site) */
+#plates{background:var(--ink);color:var(--cream);overflow:hidden}
+#plates .head{margin-left:auto;margin-right:auto;text-align:center}
+#plates .head p{color:rgba(244,234,219,.75)}
+#plates .eyebrow{color:var(--gold)}
+.show{display:grid;grid-template-columns:1fr 1.6fr .9fr;gap:36px;align-items:center}
+.copy h3{font-size:42px}
+.copy .am{font:600 18px var(--geez);color:var(--gold);margin:6px 0 12px}
+.copy .pr{font:600 28px var(--display);color:#fff}
+.copy .ds{color:rgba(244,234,219,.78);margin:10px 0 14px}
+.copy .tags{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:16px}
+.copy .tags span{font:600 12px var(--body);border:1px solid rgba(244,234,219,.3);padding:5px 10px;border-radius:999px}
+.copy .tags .veg{border-color:#7DB37F;color:#A8D5A8}
+.hot{display:flex;align-items:center;gap:6px;font-size:13px;color:rgba(244,234,219,.75)}
+.hot i{width:9px;height:9px;border-radius:50%;background:rgba(244,234,219,.2)}
+.hot i.on{background:#E2483C}
+.stage{position:relative;aspect-ratio:1;width:100%;max-width:600px;margin:0 auto}
+.stage::before{content:"";position:absolute;inset:-3%;border-radius:50%;border:1px dashed rgba(226,162,27,.35)}
+.spinner{width:100%;height:100%;animation:spin 60s linear infinite}
+.spinner img{width:100%;height:100%;filter:drop-shadow(0 30px 40px rgba(0,0,0,.55))}
+.stage.paused .spinner,.stage.show-labels .spinner{animation-play-state:paused}
+.swap{transition:transform .45s,opacity .45s}
+.swap.out{opacity:0;transform:scale(.9) rotate(-25deg)}
+.labels{position:absolute;inset:0;pointer-events:none;opacity:0;transition:opacity .3s}
+.show-labels .labels{opacity:1}
+.ln{position:absolute;left:50%;top:50%;height:0;transform-origin:0 50%}
+.ln button{position:absolute;right:0;top:0;pointer-events:auto;background:var(--paper);color:var(--ink);border:2px solid var(--gold);border-radius:999px;padding:6px 12px;font:600 13px/1.1 var(--body);white-space:nowrap;cursor:pointer;box-shadow:0 8px 20px rgba(0,0,0,.35)}
+.ln button:hover,.ln button:focus-visible{background:var(--gold)}
+.show-labels:not(.ready) .ln button{pointer-events:none}
+.ctrl{display:flex;justify-content:center;gap:10px;margin-top:22px;flex-wrap:wrap}
+.ctrl button{background:transparent;color:var(--cream);border:1px solid rgba(244,234,219,.35);border-radius:999px;padding:10px 16px;font:600 14px var(--body);cursor:pointer}
+.ctrl button[aria-pressed=true],.ctrl button[aria-expanded=true]{background:var(--cream);color:var(--ink)}
+.info{max-width:380px;margin:16px auto 0;background:var(--paper);color:var(--ink);border-radius:var(--r);padding:16px 44px 16px 18px;position:relative;text-align:left}
+.info h4{font:600 20px var(--display);color:var(--red);margin-bottom:4px}
+.info p{font-size:15px;color:var(--ink-2)}
+.info button{position:absolute;top:8px;right:10px;background:none;border:0;font-size:22px;cursor:pointer;color:var(--ink)}
+.picker{display:grid;gap:8px}
+.pick{display:flex;align-items:center;gap:12px;background:none;border:1px solid transparent;border-radius:14px;padding:10px;color:var(--cream);text-align:left;cursor:pointer;opacity:.6;transition:opacity .2s,border-color .2s}
+.pick img{width:54px;height:54px;flex:none}
+.pick b{display:block;font:600 17px var(--display)}
+.pick small{font-size:13px;color:rgba(244,234,219,.7)}
+.pick[aria-pressed=true]{opacity:1;border-color:rgba(226,162,27,.6);background:rgba(226,162,27,.08)}
+.pick:hover{opacity:1}
+.hint{text-align:center;font-size:13px;color:rgba(244,234,219,.6);margin-top:10px}
+@media(max-width:900px){
+  .show{grid-template-columns:1fr;gap:26px}
+  .picker{order:-1;grid-template-columns:1fr 1fr}
+  .pick{padding:8px;gap:8px}.pick img{width:40px;height:40px}.pick b{font-size:15px}
+  .copy{order:2}.copy h3{font-size:34px}
+  .ln button{font-size:11px;padding:4px 8px}
+}
+@media (prefers-reduced-motion:reduce){.spinner{animation:none}}
+</style>
+</head>
+<body>
+<div role="note" style="background:#1a1410;color:#f3e9dc;font:14px/1.4 system-ui,sans-serif;text-align:center;padding:8px 16px">Unofficial design concept by Dawit Sellassie. Not Mulu&#39;s official website.</div>
+
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#top"><img src="img/logo.webp" alt="Mulu logo"><div><b>Mulu</b><small>Ethiopian · Malden</small></div></a>
+    <nav class="links">
+      <a href="#menu">Menu</a><a href="#first-time">First time?</a><a href="#reviews">Reviews</a><a href="#visit">Visit</a>
+      <a class="btn btn-red" href="tel:+17818514517">Call (781) 851-4517</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero" style="padding:0">
+  <div class="wrap">
+    <div>
+      <div class="status rise"><span class="dot" id="dot"></span><span id="statusText">Checking hours…</span></div>
+      <h1 class="rise d1">Come hungry.<br>Leave <em>mulu.</em></h1>
+      <p class="lede rise d2"><span class="geez">ሙሉ</span> (mulu) means <b>full</b> in Amharic. Doro wot, sizzling tibs, kitfo and big vegetarian platters on fresh injera, made to share. Serving Malden since 2019.</p>
+      <div class="cta rise d3">
+        <a class="btn btn-red" href="#menu">See the menu</a>
+        <a class="btn btn-line" href="https://www.ubereats.com/store/ethiopian-restaurant/3i8ufDQfRtKM6VClR-Csfw" target="_blank" rel="noopener">Order delivery</a>
+      </div>
+    </div>
+    <div class="plate rise d2">
+      <img src="img/spin_veggie.webp" alt="Vegetarian combo on injera: lentils, shiro, split peas, collard greens, cabbage and salad" width="900" height="900">
+      <div class="tag t1">Veggie Combo $23.99 <span>7 dishes + salad</span></div>
+      <a class="tag t2" href="#plates" style="text-decoration:none">See what's on it ↓ <span>spin the plate</span></a>
+    </div>
+  </div>
+  <div class="tibeb"></div>
+</section>
+
+<div class="press">
+  <div class="wrap">
+    <q>8 Boston-area restaurants that will transport you to a whole different place</q>
+    <a href="https://www.bostonglobe.com/2023/06/27/arts/8-boston-restaurants-that-will-transport-you-whole-different-place/" target="_blank" rel="noopener">The Boston Globe · June 2023</a>
+  </div>
+</div>
+
+<section id="plates">
+  <div class="wrap">
+    <div class="head">
+      <span class="eyebrow">Spin the plate</span>
+      <h2>See what's on it</h2>
+      <p>Pick a favorite, then tap "What's on it?" to learn each part of the plate.</p>
+    </div>
+    <div class="show">
+      <div class="copy" id="dishCopy" aria-live="polite"></div>
+      <div>
+        <div class="stage" id="stage">
+          <div class="spinner" id="spinner"><img class="swap" id="plateImg" src="img/spin_doro.webp" alt="" width="900" height="900"></div>
+          <div class="labels" id="labels"></div>
+        </div>
+        <div class="ctrl">
+          <button type="button" id="whatBtn" aria-expanded="false">What's on it? +</button>
+          <button type="button" id="spinBtn" aria-pressed="false">❚❚ Stop spinning</button>
+        </div>
+        <div class="info" id="info" hidden><button type="button" aria-label="Close">×</button><h4></h4><p></p></div>
+        <p class="hint">Tap a label to learn what it is.</p>
+      </div>
+      <div class="picker" id="picker" aria-label="Featured dishes"></div>
+    </div>
+  </div>
+</section>
+
+<section id="first-time">
+  <div class="wrap">
+    <div class="head">
+      <span class="eyebrow">First time eating Ethiopian?</span>
+      <h2>No forks. No stress.</h2>
+      <p>Ethiopian food is eaten together from one big plate. Here's all you need to know.</p>
+    </div>
+    <div class="steps">
+      <div class="step"><div class="n">01</div><h3>Order to share</h3><p>Pick a combo or a few dishes for the table. Everything comes out together on a big tray lined with injera.</p></div>
+      <div class="step"><div class="n">02</div><h3>Tear and scoop</h3><p>Injera is a soft, slightly sour flatbread. Tear a piece with your right hand and use it to pinch up the food.</p></div>
+      <div class="step"><div class="n">03</div><h3>Eat the plate</h3><p>The injera underneath soaks up all the sauce. Most people say it's the best bite of the meal.</p></div>
+    </div>
+    <div class="heat">
+      <div style="background:var(--green)"><b>Mild</b><small>Kik alicha, gomen, alicha wot. Turmeric and garlic, no heat.</small></div>
+      <div style="background:#C77A12"><b>Medium</b><small>Sega tibs, shekla tibs. Peppers and onions, ask for it mild or hot.</small></div>
+      <div style="background:var(--red)"><b>Spicy</b><small>Doro wot, key wot, misir wot, awaze tibs. Berbere red pepper.</small></div>
+    </div>
+  </div>
+</section>
+
+<section id="menu">
+  <div class="wrap">
+    <div class="head">
+      <span class="eyebrow">The menu</span>
+      <h2>Something for every table</h2>
+      <p>Lunch, dinner and a real Ethiopian breakfast. Every main comes with injera.</p>
+    </div>
+    <div class="tabs" role="tablist">
+      <button role="tab" aria-selected="true" data-menu="main">Lunch &amp; Dinner</button>
+      <button role="tab" aria-selected="false" data-menu="breakfast">Breakfast</button>
+    </div>
+    <div class="tools">
+      <button class="chip" aria-pressed="false" data-filter="v">🌿 Vegetarian</button>
+      <button class="chip" aria-pressed="false" data-filter="s">🌶 Spicy</button>
+      <button class="chip" aria-pressed="false" data-filter="nos">Not spicy</button>
+      <input class="search" type="search" placeholder="Search: tibs, lentils, kitfo…" aria-label="Search the menu">
+    </div>
+    <nav class="cats" id="cats"></nav>
+    <div id="menuList"></div>
+    <p class="note">Prices from Mulu's current menu. Ask your server about spice level, and tell them about any allergies.</p>
+  </div>
+</section>
+
+<section id="photos">
+  <div class="wrap">
+    <div class="head"><span class="eyebrow">From our kitchen</span><h2>Made fresh, served on injera</h2></div>
+    <div class="gal">
+      <figure class="g1"><img loading="lazy" src="img/veggie-spread.webp" alt="Vegetarian spread with lentils, greens, beets and tibs"><figcaption>Vegetarian Combo</figcaption></figure>
+      <figure><img loading="lazy" src="img/doro-wot.webp" alt="Doro wot with hard-boiled egg"><figcaption>Doro Wot</figcaption></figure>
+      <figure><img loading="lazy" src="img/kitfo.webp" alt="Kitfo with injera rolls"><figcaption>Kitfo</figcaption></figure>
+      <figure class="g4"><img loading="lazy" src="img/injera.webp" alt="Rolled injera"><figcaption>Fresh injera</figcaption></figure>
+      <figure><img loading="lazy" src="img/shiro-pot.webp" alt="Tegabino shiro in a clay pot"><figcaption>Tegabino</figcaption></figure>
+      <figure><img loading="lazy" src="img/raw-platter.webp" alt="Gored gored platter with dipping sauces"><figcaption>Gored Gored</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section id="reviews">
+  <div class="wrap">
+    <div class="head"><span class="eyebrow">What guests say</span><h2>Big portions. Warm welcome.</h2></div>
+    <div class="revs">
+      <div class="rev"><div class="stars">★★★★★</div><blockquote>“Our current favorite spot for Ethiopian food. Portions are large, variety of options is greater than most others in town.”</blockquote><cite>MacKenzie G.</cite></div>
+      <div class="rev"><div class="stars">★★★★★</div><blockquote>“Everything about this place was phenomenal! The food is mouthwatering and fresh and the service is quality. Love it.”</blockquote><cite>Al J.</cite></div>
+      <div class="rev"><div class="stars">★★★★★</div><blockquote>“One of the best Ethiopian food and drinks with great customer service. I went there every weekend.”</blockquote><cite>Henok Z.</cite></div>
+    </div>
+  </div>
+</section>
+
+<section id="visit">
+  <div class="wrap">
+    <div class="head"><span class="eyebrow">Visit us</span><h2>Skip the Boston parking.</h2><p>We're on Highland Ave, a short walk from Malden Center on the Orange Line.</p></div>
+    <div class="visit">
+      <div style="display:grid;gap:22px">
+        <div class="card">
+          <p class="addr">1B Highland Ave<br>Malden, MA 02148</p>
+          <div class="cta" style="margin-top:16px">
+            <a class="btn btn-red" href="https://www.google.com/maps/dir/?api=1&destination=Mulu+Ethiopian+Restaurant,+1b+Highland+Ave,+Malden,+MA+02148" target="_blank" rel="noopener">Directions</a>
+            <a class="btn btn-line" href="tel:+17818514517">(781) 851-4517</a>
+          </div>
+          <div class="social">
+            <a class="chip" href="https://www.instagram.com/workemulu/" target="_blank" rel="noopener">Instagram</a>
+            <a class="chip" href="https://www.tiktok.com/@muluworke1" target="_blank" rel="noopener">TikTok</a>
+            <a class="chip" href="https://www.facebook.com/profile.php?id=100053771449431" target="_blank" rel="noopener">Facebook</a>
+          </div>
+        </div>
+        <div class="card">
+          <h3>Hours</h3>
+          <table class="hours" id="hours"></table>
+          <p class="note">Breakfast Thursday to Sunday, 7 AM to 12 PM.</p>
+        </div>
+      </div>
+      <div class="map"><iframe title="Map to Mulu Ethiopian Restaurant" loading="lazy" src="https://maps.google.com/maps?q=Mulu%20Ethiopian%20Restaurant%201b%20Highland%20Ave%20Malden%20MA&z=16&output=embed"></iframe></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<div class="tibeb"></div>
+<footer>
+  <div class="wrap">
+    <div><b>Mulu Ethiopian Restaurant</b><br>Serving Malden since 2019 · 1B Highland Ave, Malden, MA 02148 · (781) 851-4517</div>
+    <div>© <span id="yr"></span> Mulu Ethiopian Restaurant</div>
+  </div>
+</footer>
+
+<nav class="bar" aria-label="Quick actions">
+  <a href="tel:+17818514517"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>Call</a>
+  <a class="main" href="#menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6h16M4 12h16M4 18h10"/></svg>Menu</a>
+  <a href="https://www.google.com/maps/dir/?api=1&destination=Mulu+Ethiopian+Restaurant,+1b+Highland+Ave,+Malden,+MA+02148" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg>Directions</a>
+</nav>
+
+<script>
+// v = vegetarian, s = spicy, p = popular
+const MENU = {
+ main: [
+  ["Appetizers", [
+   ["Vegetarian Sambusa","Crispy pastry filled with seasoned lentils, onion and jalapeño. 1 per order.",5.00,"vp"],
+   ["Beef Sambusa","Crispy pastry filled with spiced ground beef. 1 per order.",5.50,"p"],
+   ["Ye Timatim Fitfit","Fresh tomatoes, onion and jalapeño in a lemon-vinegar dressing.",6.99,"v"],
+   ["Ethiopian Salad","Lettuce, tomato, red onion and jalapeño with lemon-vinegar dressing.",6.99,"v"],
+   ["Ye Suf Fitfit","Sunflower seed sauce with onion, jalapeño and spices, mixed with injera.",6.99,"v"],
+   ["Ayib Be Gomen","Homemade cottage cheese with finely chopped collard greens and herbs.",6.99,"v"]]],
+  ["Beef & Lamb", [
+   ["Awaze Tibs","Cubed lean beef in seasoned butter with sautéed onions, berbere and awaze sauce.",24.99,"sp"],
+   ["Shekla Tibs","Beef with onion, jalapeño, garlic and olive oil, served sizzling hot.",24.99,"p"],
+   ["Sega Tibs","Cubed beef with jalapeño, onion and tomato. Mild or hot.",24.99,""],
+   ["Biret Mitad Tibs (Beef)","Fresh cubed beef with onion, jalapeño, garlic and olive oil.",24.99,""],
+   ["Yebeg Tibs","Cubed lamb sautéed with onion, jalapeño and tomato.",25.99,"p"],
+   ["Biret Mitad Tibs (Lamb)","Fresh cubed lamb with onion, jalapeño, garlic and olive oil.",25.99,""],
+   ["Ye Tibs Firfir","Cubed beef sautéed in berbere, tossed with pieces of injera.",25.99,"s"],
+   ["Ye Quanta Firfir","Ethiopian beef jerky sautéed in berbere with pieces of injera.",25.99,"s"],
+   ["Kitfo","Seasoned minced lean beef in spiced butter, with homemade cheese. Raw or cooked.",24.99,"p"],
+   ["Kitfo Dulet","Spicy minced lean beef in butter with jalapeño and onion.",25.99,"s"],
+   ["Gored Gored","Spicy cubed lean beef in melted butter sauce. Raw or cooked.",23.99,"s"],
+   ["Ye Bere Key Wot","Cubed beef stewed with onion and hot berbere.",24.99,"s"],
+   ["Ye Bere Alicha Wot","Cubed beef stewed with onion and mild turmeric.",23.99,""]]],
+  ["Chicken", [
+   ["Doro Wot","Chicken leg or thigh slow-simmered in red pepper sauce, served with hard-boiled egg.",24.99,"sp"],
+   ["Ye Doro Tibs","Chicken breast cooked with onion and jalapeño, served with Ethiopian salad.",23.99,""]]],
+  ["Vegetarian", [
+   ["Misir Wot (Spicy)","Red split lentils stewed with onion, garlic and berbere.",15.99,"vs"],
+   ["Misir Alicha (Mild)","Split lentils in a mild turmeric sauce with onion.",15.99,"v"],
+   ["Tegabino Shiro","Thick, traditional stew of roasted ground legumes and berbere.",15.99,"vsp"],
+   ["Kik Alicha","Yellow split peas with onion, garlic and a touch of turmeric. Mild.",15.99,"v"],
+   ["Gomen Wot","Fresh collard greens sautéed with onion and garlic. Mild.",15.99,"v"],
+   ["Cabbage Wot","Cabbage, potato and carrot with onion, garlic and turmeric.",15.99,"v"]]],
+  ["Fish", [
+   ["Whole Fried Tilapia","A la carte.",13.99,""],
+   ["Fried Tilapia with Salad","Whole fried tilapia with Ethiopian salad.",18.99,""],
+   ["Fried Tilapia & Veggie Combo","Whole fried tilapia with the full vegetarian combo.",35.99,""]]],
+  ["Combos", [
+   ["Vegetarian Combo","Tegabino, spicy and mild lentils, kik alicha, gomen, atkilt wot and salad.",23.99,"vp"],
+   ["Non-Vegetarian Combo","Beef key wot (spicy or mild), minchet abish and doro wot.",25.99,""],
+   ["Ethiopian Combo","Seven vegetarian dishes plus minchet abish, beef alicha wot and doro wot.",34.99,"p"],
+   ["Ethiopian Combo for 2","The full vegetarian combo plus beef wot and doro wot with egg. Made for sharing.",41.99,"p"]]],
+  ["Kids, Dessert & Extras", [
+   ["Kids Chicken Nuggets & Fries","",10.00,""],
+   ["Baklava","",6.00,"v"],
+   ["Chocolate Mousse","",6.00,"v"],
+   ["Extra Injera","",1.75,"v"]]]
+ ],
+ breakfast: [
+  ["Breakfast", [
+   ["Breakfast Combo","Our most popular breakfast: kinche, ful, scrambled eggs and chechebsa, with bread or injera.",19.99,"vp"],
+   ["Mulu Breakfast","Kitfo, shekla tibs and quanta firfir with spiced butter and berbere.",18.99,"sp"],
+   ["Ful","Mashed fava beans cooked with onion, tomato and spices.",9.95,"v"],
+   ["Ful Special","Seasoned beans with diced tomato, onion, pepper and egg.",11.00,"v"],
+   ["Firfir (Vegan)","Shredded injera stir-fried with traditional spices and olive oil.",9.95,"v"],
+   ["Quanta or Tibs Firfir","Beef jerky or fresh beef sautéed with berbere.",12.00,"s"],
+   ["Special Firfir","Half spicy, half mild firfir with egg and collard greens.",13.99,"s"],
+   ["Kinche","Cracked wheat porridge with herbal butter or olive oil.",9.99,"v"],
+   ["Chechebsa","Torn wheat flatbread tossed in spiced house butter.",9.99,"v"],
+   ["Gluten-Free Chechebsa","Made with teff bread.",11.99,"v"],
+   ["Chechebsa Special","Chechebsa with spicy egg.",12.99,"v"],
+   ["Scrambled Eggs","With tomato, onion and pepper, served with injera.",8.99,"v"],
+   ["Tofu Tibs","Ethiopian-style tofu with onion, pepper and seasoning.",13.99,"v"],
+   ["Special Fetira","Bread firfir, salad, yogurt and scrambled egg.",11.00,"v"],
+   ["Bula Be Kitfo","Enset porridge with kitfo in spiced butter.",18.99,""],
+   ["Milas Senber","Finely chopped seasoned beef with onion, herbs and mild spice.",13.00,""],
+   ["Dulet","Beef tripe, liver and lean meat sautéed with berbere, onion and herbs.",16.00,"s"]]],
+  ["Coffee & Drinks", [
+   ["Regular Coffee","",2.00,""],["Espresso","",4.00,""],["Latte","",3.99,""],
+   ["Tea","Hot black tea.",2.00,""],["Kisher Tea","Traditional tea with ginger, cinnamon or cloves.",2.00,""],
+   ["Juice","",4.00,""],["Avocado Juice","",9.99,""]]]
+ ]
+};
+
+const state = {menu:"main", filters:new Set(), q:""};
+const list = document.getElementById("menuList"), cats = document.getElementById("cats");
+const slug = s => s.toLowerCase().replace(/[^a-z]+/g,"-");
+const esc = s => s.replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+
+function match(it){
+  const [n,d,,t] = it, f = state.filters;
+  if (f.has("v") && !t.includes("v")) return false;
+  if (f.has("s") && !t.includes("s")) return false;
+  if (f.has("nos") && t.includes("s")) return false;
+  return !state.q || (n+" "+d).toLowerCase().includes(state.q);
+}
+function render(){
+  let html = "", chips = "";
+  for (const [cat, items] of MENU[state.menu]){
+    const shown = items.filter(match);
+    if (!shown.length) continue;
+    chips += `<a class="chip" href="#c-${slug(cat)}">${esc(cat)}</a>`;
+    html += `<div class="cat" id="c-${slug(cat)}"><h3>${esc(cat)} <small>${shown.length} items</small></h3><div class="items">` +
+      shown.map(([n,d,p,t]) => `<div class="item"><div class="top"><span class="name">${esc(n)}<span class="badges">${
+        (t.includes("p")?'<span class="b p">Popular</span>':"")+(t.includes("v")?'<span class="b v">Veg</span>':"")+(t.includes("s")?'<span class="b s">Spicy</span>':"")
+      }</span></span><span class="fill"></span><span class="price">$${p.toFixed(2)}</span></div>${d?`<p>${esc(d)}</p>`:""}</div>`).join("") +
+      `</div></div>`;
+  }
+  list.innerHTML = html || `<p class="empty">Nothing matches that. Try another search.</p>`;
+  cats.innerHTML = chips;
+}
+document.querySelectorAll("[data-menu]").forEach(b => b.onclick = () => {
+  state.menu = b.dataset.menu;
+  document.querySelectorAll("[data-menu]").forEach(x => x.setAttribute("aria-selected", x === b));
+  render();
+});
+document.querySelectorAll("[data-filter]").forEach(b => b.onclick = () => {
+  const k = b.dataset.filter, on = !state.filters.has(k);
+  if (on){ state.filters.add(k); if (k==="s") state.filters.delete("nos"); if (k==="nos") state.filters.delete("s"); }
+  else state.filters.delete(k);
+  document.querySelectorAll("[data-filter]").forEach(x => x.setAttribute("aria-pressed", state.filters.has(x.dataset.filter)));
+  render();
+});
+document.querySelector(".search").oninput = e => { state.q = e.target.value.trim().toLowerCase(); render(); };
+render();
+
+// Hours, in Malden time. [open, close] in hours; close past 24 = after midnight.
+const DAYS = ["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"];
+const HOURS = {0:[12,25],1:null,2:[12,24],3:[12,25],4:[12,25],5:[12,25],6:[12,25]};
+const BREAKFAST = {0:1,4:1,5:1,6:1}; // Thu–Sun from 7 AM
+const fmt = h => { h %= 24; return h===0 ? "12 AM" : h===12 ? "12 PM" : h<12 ? h+" AM" : (h-12)+" PM"; };
+const now = new Date(new Date().toLocaleString("en-US",{timeZone:"America/New_York"}));
+const day = now.getDay(), hr = now.getHours() + now.getMinutes()/60;
+function isOpen(){
+  const today = HOURS[day], yest = HOURS[(day+6)%7];
+  if (yest && yest[1] > 24 && hr < yest[1]-24) return [true, fmt(yest[1])];
+  if (BREAKFAST[day] && hr >= 7 && hr < 12) return [true, today ? fmt(today[1]) : "12 PM"];
+  if (today && hr >= today[0] && hr < today[1]) return [true, fmt(today[1])];
+  return [false];
+}
+const [open, until] = isOpen();
+document.getElementById("dot").classList.toggle("on", open);
+document.getElementById("statusText").textContent = open ? `Open now · until ${until}` :
+  (() => { for (let i=0;i<8;i++){ const d=(day+i)%7, o = BREAKFAST[d] ? 7 : HOURS[d]?.[0]; if (o==null) continue; if (i===0 && hr>=o) continue;
+    return `Closed · opens ${i===0?"today":i===1?"tomorrow":DAYS[d]} at ${fmt(o)}`; } })();
+document.getElementById("hours").innerHTML = [2,3,4,5,6,0,1].map(d =>
+  `<tr class="${d===day?"today":""}"><td>${DAYS[d]}</td><td>${HOURS[d] ? fmt(HOURS[d][0])+" – "+fmt(HOURS[d][1]) : "Closed"}</td></tr>`).join("");
+document.getElementById("yr").textContent = now.getFullYear();
+
+// ---- Spinning plate. Label spots: angle in degrees (0 = right, 90 = down), r = % of plate width from the centre.
+const PLATES = [
+ {name:"Doro Wot", am:"ዶሮ ወጥ", price:24.99, img:"img/spin_doro.webp", heat:3,
+  desc:"Chicken slow-simmered in red pepper sauce, served with a hard-boiled egg.",
+  labels:[{t: "Chicken", a: 146, r: 4.0}, {t: "Boiled egg", a: 34, r: 18.8}, {t: "Doro wot", a: -135, r: 26.7}, {t: "Injera", a: 176, r: 35.6}]},
+ {name:"Awaze Tibs", am:"አዋዜ ጥብስ", price:24.99, img:"img/spin_tibs.webp", heat:3,
+  desc:"Cubed lean beef in seasoned butter with sautéed onions, berbere and awaze sauce.",
+  labels:[{t: "Awaze tibs", a: -124, r: 4.0}, {t: "Sautéed onions", a: -141, r: 21.3}, {t: "Awaze sauce", a: -6, r: 33.5}, {t: "Injera", a: 143, r: 37.3}]},
+ {name:"Kitfo", am:"ክትፎ", price:24.99, img:"img/spin_kitfo.webp", heat:2,
+  desc:"Minced lean beef in spiced butter with homemade cheese. Served raw or cooked.",
+  labels:[{t: "Kitfo", a: 180, r: 2.2}, {t: "Ayib", a: -18, r: 28.1}, {t: "Mitmita", a: 37, r: 29.8}, {t: "Injera", a: -159, r: 38.0}]},
+ {name:"Vegetarian Combo", am:"የጾም በያይነቱ", price:23.99, img:"img/spin_veggie.webp", heat:2, veg:true,
+  desc:"Seven dishes and a salad on one big injera. The best way to try everything.",
+  labels:[{t: "Salad", a: -45, r: 1.6}, {t: "Tegabino shiro", a: -86, r: 30.1}, {t: "Misir wot", a: -34, r: 29.6}, {t: "Mild lentils", a: 12, r: 31.3}, {t: "Kik alicha", a: 64, r: 29.6}, {t: "Gomen", a: 122, r: 29.0}, {t: "Atkilt wot", a: 180, r: 30.6}, {t: "Injera", a: -42, r: 44.8}]}
+];
+const INFO = {
+ "Injera":"Soft, spongy flatbread made from teff. It's the plate, the spoon and the bread.",
+ "Tegabino shiro":"A thick, rich stew of roasted ground legumes and berbere. Vegetarian.",
+ "Misir wot":"Red lentils stewed with onion, garlic and berbere. Spicy and vegetarian.",
+ "Mild lentils":"Split lentils cooked in a gentle turmeric sauce. No heat.",
+ "Kik alicha":"Yellow split peas with onion, garlic and a touch of turmeric. Mild.",
+ "Gomen":"Collard greens sautéed with onion and garlic. Mild.",
+ "Atkilt wot":"Cabbage, potato and carrot cooked with turmeric. Mild.",
+ "Salad":"Lettuce, tomato and onion with a lemon dressing. Cools things down.",
+ "Chicken":"A bone-in chicken leg, cooked until it falls off the bone.",
+ "Doro wot":"Chicken slow-simmered for hours in berbere and onion. The dish of every Ethiopian holiday.",
+ "Boiled egg":"A whole egg cooked in the doro wot sauce. Part of the tradition.",
+ "Awaze tibs":"Cubes of lean beef seared in spiced butter with onions and berbere.",
+ "Sautéed onions":"Onions cooked down in the pan with the beef until soft and sweet.",
+ "Awaze sauce":"A spicy red chili paste for dipping. A little goes a long way.",
+ "Kitfo":"Finely minced lean beef in warm spiced butter (niter kibbeh). Ask for it raw, rare or cooked.",
+ "Ayib":"Mild, fresh homemade cheese, like cottage cheese. It cools the heat.",
+ "Mitmita":"A hot chili spice blend. Dip lightly."
+};
+const $ = s => document.querySelector(s);
+const stage = $("#stage"), spinner = $("#spinner"), plateImg = $("#plateImg");
+let cur = 0, labelsOn = false, pinned = false;
+const reduced = matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+function angleNow(){
+  const m = getComputedStyle(spinner).transform;
+  if (!m || m === "none") return 0;
+  const [a,b] = m.slice(7,-1).split(",").map(Number);
+  return Math.atan2(b,a) * 180 / Math.PI;
+}
+function drawLabels(){
+  const off = angleNow(), d = PLATES[cur];
+  $("#labels").innerHTML = d.labels.map(l => {
+    const a = l.a + off, w = Math.max(l.r, 0.1);
+    return `<div class="ln" style="width:${w}%;transform:rotate(${a}deg)"><button type="button" data-k="${l.t}" style="transform:translate(50%,-50%) rotate(${-a}deg)">${l.t}</button></div>`;
+  }).join("");
+  stage.classList.add("ready");
+}
+function setLabels(on){
+  labelsOn = on;
+  stage.classList.toggle("show-labels", on);
+  stage.classList.remove("ready");
+  $("#whatBtn").setAttribute("aria-expanded", on);
+  $("#whatBtn").textContent = on ? "Hide labels −" : "What's on it? +";
+  if (on) requestAnimationFrame(drawLabels);
+}
+function showDish(i){
+  cur = i; const d = PLATES[i];
+  $("#info").hidden = true;
+  $("#dishCopy").innerHTML = `<span class="eyebrow">0${i+1} / 0${PLATES.length}</span><h3>${d.name}</h3><div class="am" lang="am">${d.am}</div>
+    <div class="pr">$${d.price.toFixed(2)}</div><p class="ds">${d.desc}</p>
+    <div class="tags">${d.veg ? '<span class="veg">Vegetarian</span>' : ""}<span>Served on injera</span></div>
+    <div class="hot" aria-label="Spice ${d.heat} of 3">Spice ${[1,2,3].map(n => `<i class="${n <= d.heat ? "on" : ""}"></i>`).join("")}</div>`;
+  plateImg.classList.add("out");
+  setTimeout(() => { plateImg.src = d.img; plateImg.alt = d.name + " on injera, seen from above"; plateImg.classList.remove("out"); if (labelsOn) drawLabels(); }, reduced ? 0 : 300);
+  document.querySelectorAll(".pick").forEach((b,n) => b.setAttribute("aria-pressed", n === i));
+}
+$("#picker").innerHTML = PLATES.map((d,i) => `<button type="button" class="pick" aria-pressed="false" data-i="${i}"><img src="${d.img}" alt="" width="54" height="54"><span><b>${d.name}</b><small>$${d.price.toFixed(2)}</small></span></button>`).join("");
+document.querySelectorAll(".pick").forEach(b => b.onclick = () => showDish(+b.dataset.i));
+$("#whatBtn").onclick = () => { pinned = !labelsOn; setLabels(pinned); };
+stage.addEventListener("mouseenter", () => { if (matchMedia("(hover:hover)").matches && !labelsOn) setLabels(true); });
+stage.addEventListener("mouseleave", () => { if (!pinned) setLabels(false); });
+$("#spinBtn").onclick = () => {
+  const paused = stage.classList.toggle("paused");
+  $("#spinBtn").setAttribute("aria-pressed", paused);
+  $("#spinBtn").textContent = paused ? "▶ Spin" : "❚❚ Stop spinning";
+};
+$("#labels").addEventListener("click", e => {
+  const b = e.target.closest("button"); if (!b) return;
+  const k = b.dataset.k; $("#info h4").textContent = k; $("#info p").textContent = INFO[k] || "";
+  $("#info").hidden = false;
+  $("#info").scrollIntoView({behavior: reduced ? "auto" : "smooth", block: "center"});
+});
+$("#info button").onclick = () => $("#info").hidden = true;
+showDish(0);
+</script>
+</body>
+</html>
